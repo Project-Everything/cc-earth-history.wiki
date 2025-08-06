@@ -1,0 +1,24 @@
+# August 2025
+## August 3rd
+* CC Earth opens to the public
+* Wien (Vienna) is founded by SpektrSoyuz
+* * The Great Flattening begins
+* Tokyo is founded by SpektrSoyuz
+* Palmyra is founded by Treasure_Man
+## August 4th
+* Arasaka is founded by ZavidLife
+* Osterreich (Austria) is founded by SpektrSoyuz
+* Warszawa (Warsaw) is founded by HubercikPL2003
+* Chongqing is founded by roxandtol_
+* Samoa is founded by FalCuagse
+* Jubilife is founded by Vena_Cava_
+* Palmyra is re-created by Treasure_Man
+## August 5th
+* Kyushu is founded by MssrM00ny
+* Babylon is founded by Petem8
+* Polish_Empire is founded by HubercikPL2003
+## August 6th
+* New_York is founded by cuerny
+* Agartha is founded by JamessV
+* ResourceCenter_2.0 is founded by Dieco
+* New_Jersey is founded by Tajeks
