@@ -24,4 +24,4 @@
 * ResourceCenter_2.0 is founded by Dieco
 * Kensington is founded by Tajeks
 ## August 7th
-* 
+* Hawaii is founded by just_perq
