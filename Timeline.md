@@ -20,6 +20,8 @@
   * The Polish-Austrian gold race began
 ## August 6th
 * New_York is founded by cuerny
-* Agartha is founded by JamessV
+* Novaya is founded by JamessV
 * ResourceCenter_2.0 is founded by Dieco
-* New_Jersey is founded by Tajeks
+* Kensington is founded by Tajeks
+## August 7th
+* 
