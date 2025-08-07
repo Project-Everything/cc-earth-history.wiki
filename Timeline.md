@@ -17,6 +17,7 @@
 * Kyushu is founded by MssrM00ny
 * Babylon is founded by Petem8
 * Polish_Empire is founded by HubercikPL2003
+* * The Polish-Austrian gold race began
 ## August 6th
 * New_York is founded by cuerny
 * Agartha is founded by JamessV
