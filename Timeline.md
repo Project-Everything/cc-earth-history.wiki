@@ -2,7 +2,7 @@
 ## August 3rd
 * CC Earth opens to the public
 * Wien (Vienna) is founded by SpektrSoyuz
-* * The Great Flattening begins
+  * The Great Flattening begins
 * Tokyo is founded by SpektrSoyuz
 * Palmyra is founded by Treasure_Man
 ## August 4th
@@ -17,7 +17,7 @@
 * Kyushu is founded by MssrM00ny
 * Babylon is founded by Petem8
 * Polish_Empire is founded by HubercikPL2003
-* * The Polish-Austrian gold race began
+  * The Polish-Austrian gold race began
 ## August 6th
 * New_York is founded by cuerny
 * Agartha is founded by JamessV
