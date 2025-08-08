@@ -25,3 +25,5 @@
 * Kensington is founded by Tajeks
 ## August 7th
 * Hawaii is founded by just_perq
+* Berlin is founded by gamer552233
+* Milan is founded by cuerny
