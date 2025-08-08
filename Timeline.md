@@ -26,4 +26,5 @@
 ## August 7th
 * Hawaii is founded by just_perq
 * Berlin is founded by gamer552233
+* Osterreich is renamed to the Holy Roman Empire
 * Milan is founded by cuerny
