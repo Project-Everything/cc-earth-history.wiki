@@ -28,3 +28,6 @@
 * Berlin is founded by gamer552233
 * Osterreich is renamed to the Holy Roman Empire
 * Milan is founded by cuerny
+## August 8th
+* London is founded by MssrM00ny
+* Britain is founded by MssrM00ny
