@@ -20,7 +20,7 @@
   * The Polish-Austrian gold race begins
 ## August 6th
 * New_York is founded by cuerny
-* Novaya is founded by JamessV
+* Predelami Zemel is founded by JamessV
 * ResourceCenter_2.0 is founded by Dieco
 * Kensington is founded by Tajeks
 ## August 7th
@@ -30,4 +30,9 @@
 * Milan is founded by cuerny
 ## August 8th
 * London is founded by MssrM00ny
-* Britain is founded by MssrM00ny
+* England is founded by MssrM00ny
+## August 9th
+* California is founded by HailSnickers
+* Lakeview is founded by Nixx37
+## August 10th
+*
