@@ -29,8 +29,8 @@
 * Osterreich is renamed to the Holy Roman Empire
 * Milan is founded by cuerny
 ## August 8th
-* London is founded by MssrM00ny
-* England is founded by MssrM00ny
+* london is founded by MssrM00ny
+* england is founded by MssrM00ny
 ## August 9th
 * California is founded by HailSnickers
 * Lakeview is founded by Nixx37
