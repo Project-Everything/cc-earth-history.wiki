@@ -39,5 +39,6 @@
 ## August 11th
 * East Iceland is founded by _boat_man
 ## August 12th
+* The United Nations is founded by the Holy Roman Empire and england
 * West Icedland is founded by _boat_man
 * Camagüey is founded by JustMorozov91
