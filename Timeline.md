@@ -36,3 +36,8 @@
 * Lakeview is founded by Nixx37
 ## August 10th
 *
+## August 11th
+* East Iceland is founded by _boat_man
+## August 12th
+* West Icedland is founded by _boat_man
+* Camagüey is founded by JustMorozov91
