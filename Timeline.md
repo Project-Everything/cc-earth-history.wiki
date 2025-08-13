@@ -42,3 +42,5 @@
 * The United Nations is founded by the Holy Roman Empire and england
 * West Icedland is founded by _boat_man
 * Camagüey is founded by JustMorozov91
+August 13th
+* Africa is founded by Tajeks
