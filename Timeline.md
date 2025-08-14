@@ -7,7 +7,7 @@
 * Palmyra is founded by Treasure_Man
 ## August 4th
 * Arasaka is founded by ZavidLife
-* Osterreich is founded by SpektrSoyuz
+* Österreich is founded by SpektrSoyuz
 * Warszawa is founded by HubercikPL2003
 * Chongqing is founded by roxandtol_
 * Samoa is founded by FalCuagse
@@ -21,7 +21,7 @@
 ## August 6th
 * New_York is founded by cuerny
 * Predelami Zemel is founded by JamessV
-* ResourceCenter_2.0 is founded by Dieco
+* Greenland is founded by Dieco
 * Kensington is founded by Tajeks
 ## August 7th
 * Hawaii is founded by just_perq
@@ -35,7 +35,7 @@
 * California is founded by HailSnickers
 * Lakeview is founded by Nixx37
 ## August 10th
-*
+* The Great Diggening begins
 ## August 11th
 * East Iceland is founded by _boat_man
 ## August 12th
@@ -44,3 +44,5 @@
 * Camagüey is founded by JustMorozov91
 August 13th
 * Africa is founded by Tajeks
+* ResourceCenter is founded by Dieco
+* Toyama is deleted
