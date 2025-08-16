@@ -38,11 +38,13 @@
 * The Great Diggening begins
 ## August 11th
 * East Iceland is founded by _boat_man
-## August 12th
 * The United Nations is founded by the Holy Roman Empire and england
+## August 12th
 * West Icedland is founded by _boat_man
 * Camagüey is founded by JustMorozov91
-August 13th
+## August 13th
 * Africa is founded by Tajeks
 * ResourceCenter is founded by Dieco
 * Toyama is deleted
+## August 15th
+* likely is founded by Izer_
