@@ -54,3 +54,4 @@
 * Pinellas is founded by SirFiggles
 * The Holy Roman Empire is deleted
 * The Polish-Lithuanian Commonwealth is founded by SpektrSoyuz and HubercikPL2003
+* The Polish-Lithuanian Commonwealth is renamed to the Holy Roman Empire
