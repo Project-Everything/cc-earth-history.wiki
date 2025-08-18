@@ -46,5 +46,9 @@
 * Africa is founded by Tajeks
 * ResourceCenter is founded by Dieco
 * Toyama is deleted
+## August 14th
+* Osaka is founded by MarshTheFish
 ## August 15th
 * likely is founded by Izer_
+## August 18th
+* Pinellas is founded by SirFiggles
