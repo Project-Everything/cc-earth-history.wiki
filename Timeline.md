@@ -52,3 +52,5 @@
 * likely is founded by Izer_
 ## August 18th
 * Pinellas is founded by SirFiggles
+* The Holy Roman Empire is deleted
+* The Polish-Lithuanian Commonwealth is founded by SpektrSoyuz and HubercikPL2003
