@@ -52,8 +52,5 @@
 * likely is founded by Izer_
 ## August 18th
 * Pinellas is founded by SirFiggles
-* The Holy Roman Empire is deleted
 * Vilnius is founded by SpektrSoyuz
-* The Polish-Lithuanian Commonwealth is founded by SpektrSoyuz and HubercikPL2003
-* The Polish-Lithuanian Commonwealth is renamed to the Holy Roman Empire
 * Vilnius is deleted by SpektrSoyuz
