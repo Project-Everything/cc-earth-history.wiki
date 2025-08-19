@@ -54,3 +54,5 @@
 * Pinellas is founded by SirFiggles
 * Vilnius is founded by SpektrSoyuz
 * Vilnius is deleted by SpektrSoyuz
+## August 19th
+* The Great Flattening concludes
