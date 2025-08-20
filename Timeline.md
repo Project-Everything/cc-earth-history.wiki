@@ -56,3 +56,4 @@
 * Vilnius is deleted by SpektrSoyuz
 ## August 19th
 * The Great Flattening concludes
+* Australia is founded by Demadunk
