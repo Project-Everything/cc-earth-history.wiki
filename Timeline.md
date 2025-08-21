@@ -57,3 +57,8 @@
 ## August 19th
 * The Great Flattening concludes
 * Australia is founded by Demadunk
+## August 20th
+* Global Economic Alliance is founded by Dieco
+* Iceland is founded by Crowblers
+## August 21st
+* blarney is founded by SummerBTW
