@@ -37,10 +37,10 @@
 ## August 10th
 * The Great Diggening begins
 ## August 11th
-* East Iceland is founded by _boat_man
+* Húsavík is founded by _boat_man
 * The United Nations is founded by the Holy Roman Empire and england
 ## August 12th
-* West Icedland is founded by _boat_man
+* Kirkjubæjarklaustur is founded by _boat_man
 * Camagüey is founded by JustMorozov91
 ## August 13th
 * Africa is founded by Tajeks
@@ -62,3 +62,9 @@
 * Iceland is founded by Crowblers
 ## August 21st
 * blarney is founded by SummerBTW
+## August 27th
+* Congo is founded by mchristie
+## August 30th
+* Bonito is founded by BuzzyPencil
+## August 31st
+* a is founded by Jeffster1235
