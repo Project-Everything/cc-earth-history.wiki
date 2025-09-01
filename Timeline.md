@@ -58,7 +58,7 @@
 * The Great Flattening concludes
 * Adelaide (originally Australia) is founded by Demadunk
 ## August 20th
-* Global Economic Alliance is founded by Dieco
+* The Global Economic Alliance is founded by Dieco
 * Iceland is founded by Crowblers
 ## August 21st
 * blarney is founded by SummerBTW
@@ -71,3 +71,4 @@
 * The Holy Roman Empire is the first nation to have a Bank of over 100,000 gold
 * b is deleted by Jeffster1235
 * Australia is founded by Demadunk
+* Greenland is deleted by the server
