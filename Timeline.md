@@ -62,6 +62,8 @@
 * Iceland is founded by Crowblers
 ## August 21st
 * blarney is founded by SummerBTW
+## August 22nd
+* Dome F is founded by SCHIZOPHRENIC_01
 ## August 27th
 * Congo is founded by mchristie
 ## August 30th
