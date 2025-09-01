@@ -74,3 +74,4 @@
 * Australia is founded by Demadunk
 * The Holy Roman Empire is renamed to the European Union
 * Greenland is deleted by the server
+* Texas is founded by GH5T
