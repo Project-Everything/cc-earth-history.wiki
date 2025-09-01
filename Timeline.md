@@ -68,6 +68,7 @@
 * Bonito is founded by BuzzyPencil
 ## August 31st
 * a is founded by Jeffster1235
+* a is deleted by Jeffster1235
 * The Holy Roman Empire is the first nation to have a Bank of over 100,000 gold
 * b is deleted by Jeffster1235
 * Australia is founded by Demadunk
