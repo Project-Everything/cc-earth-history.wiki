@@ -76,3 +76,6 @@
 * Greenland is deleted by the server
 * Texas is founded by GH5T
 * North American Union is founded by GH5T
+## September 2nd
+* Vilnius is founded by SpektrSoyuz
+* Vilnius is deleted by SpektrSoyuz
