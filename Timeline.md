@@ -81,6 +81,8 @@
 * Vilnius is deleted by SpektrSoyuz
 ## September 4th
 * Sakhalin is founded by MrBobBoy
+## September 5th
+* Lakeside is founded by Nixx37
 ## September 17th
 * Pyongyang is founded by PseudoLucyd
 ## September 20th
