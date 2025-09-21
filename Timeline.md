@@ -79,3 +79,9 @@
 ## September 2nd
 * Vilnius is founded by SpektrSoyuz
 * Vilnius is deleted by SpektrSoyuz
+## September 4th
+* Sakhalin is founded by MrBobBoy
+## September 17th
+* Pyongyang is founded by PseudoLucyd
+## September 20th
+* East Sakhalin is founded by Jeffster1235
