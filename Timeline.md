@@ -1,2 +1,2 @@
 # February 2026
-TBD
+**February 19th** - CC Earth re-opens.
