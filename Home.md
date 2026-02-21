@@ -1,7 +1,7 @@
 # CC Earth History
 Welcome to the CC Earth history wiki!
 
-View the timeline of CC Earth [here](Timeline).
+View the CC Earth timeline [here](Timeline).
 
 If you want to add or modify the timeline, please ensure that the event is relevant to the server's history and that dates are correct.
 
