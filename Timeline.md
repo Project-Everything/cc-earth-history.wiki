@@ -10,6 +10,7 @@
 * Gdansk (town) is created
 * Jeju (town) is created
 * Karakorum (town) is created
+* Kerguelen Islands (town) is created
 * Khorog (town) is created
 * London (town) is created
 * Nevada (town) is created
@@ -23,6 +24,7 @@
 * Texas (town) is created
 * Tokyo (town) is created
 * Warszawa (town) is created
+* World Spawn (town) is created
 * Yuzhou (town) is created
 * American Federation (nation) is created
 * Byzantium (nation) is created
