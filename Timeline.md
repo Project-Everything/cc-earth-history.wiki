@@ -21,9 +21,10 @@
 * Tokyo (town) is created
 * Warszawa (town) is created
 * Yuzhou (town) is created
+* Gdansk (town) is created
 * American Federation (nation) is created
 * Byzantium (nation) is created
 * England (nation) is created
 * Japan (nation) is created
 * Khamag Mongol (nation) is created
-* United Kingdom (nation) is created
+* United Kingdom (nation) is created=
