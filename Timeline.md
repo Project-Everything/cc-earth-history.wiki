@@ -2,6 +2,7 @@
 ## February 20th
 * CC Earth is opened to the public.
 * Asahikawa (town) is created
+* Beijing (town) is created
 * Bristol (town) is created
 * Buenos Aires (town) is created
 * Canakkale (town) is created
