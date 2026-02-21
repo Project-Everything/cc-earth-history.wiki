@@ -4,8 +4,10 @@
 * Asahikawa (town) is created
 * Bristol (town) is created
 * Buenos Aires (town) is created
+* Canakkale (town) is created
 * Chongqing (town) is created
 * Constantinople (town) is created
+* Gdansk (town) is created
 * Jeju (town) is created
 * Karakorum (town) is created
 * Khorog (town) is created
@@ -21,7 +23,6 @@
 * Tokyo (town) is created
 * Warszawa (town) is created
 * Yuzhou (town) is created
-* Gdansk (town) is created
 * American Federation (nation) is created
 * Byzantium (nation) is created
 * England (nation) is created
