@@ -13,6 +13,7 @@
 * Khorog (town) is created
 * London (town) is created
 * Nevada (town) is created
+* Odessa (town) is created
 * Panau (town) is created
 * Pattaya (town) is created
 * Safehouse (town) is created
