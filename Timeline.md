@@ -8,6 +8,7 @@
 * Canakkale (town) is created
 * Chongqing (town) is created
 * Constantinople (town) is created
+* Esa (town) is created
 * Gdansk (town) is created
 * Jeju (town) is created
 * Karakorum (town) is created
@@ -31,5 +32,5 @@
 * Byzantium (nation) is created
 * England (nation) is created
 * Japan (nation) is created
-* Khamag Mongol (nation) is created
+* Mongol Empire (nation) is created
 * United Kingdom (nation) is created
