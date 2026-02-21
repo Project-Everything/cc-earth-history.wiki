@@ -29,4 +29,4 @@
 * England (nation) is created
 * Japan (nation) is created
 * Khamag Mongol (nation) is created
-* United Kingdom (nation) is created=
+* United Kingdom (nation) is created
