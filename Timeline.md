@@ -58,6 +58,7 @@
 * **Formosa** (town) is created
 
 ## February 23rd
+* **Belozersk** (town) is created
 * **Culvers** (town) is created
 * **Dacia** (town) is created
 * **Daguanyuan** (town) is created
