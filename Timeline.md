@@ -65,6 +65,6 @@
 * **The Rig Commonwealth** (town) is created
 * **Ulan Ude** (town) is created
 * **Volga** (town) is created
-* **Albac** (town) was sent to ruins
-* **East Dacia** (town) was abandoned
+* **Albac** (town) is sent to ruins
+* **East Dacia** (town) is abandoned
 
