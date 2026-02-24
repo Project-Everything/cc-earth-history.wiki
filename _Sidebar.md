@@ -17,9 +17,9 @@
 * [Cook Island](https://github.com/Project-Everything/cc-earth-history/wiki/Cook-Island)
 * [Croatia](https://github.com/Project-Everything/cc-earth-history/wiki/Croatia)
 * [Culvers](https://github.com/Project-Everything/cc-earth-history/wiki/Culvers)
-* [Dacia](https://github.com/Project-Everything/cc-earth-history/wiki/Dacia
+* [Dacia](https://github.com/Project-Everything/cc-earth-history/wiki/Dacia)
 * [Daguanyuan](https://github.com/Project-Everything/cc-earth-history/wiki/Daguanyuan)
-* [East Dacia](https://github.com/Project-Everything/cc-earth-history/wiki/East-Dacia
+* [East Dacia](https://github.com/Project-Everything/cc-earth-history/wiki/East-Dacia)
 * [Erie](https://github.com/Project-Everything/cc-earth-history/wiki/Erie)
 * [Forks](https://github.com/Project-Everything/cc-earth-history/wiki/Forks)
 * [Formosa](https://github.com/Project-Everything/cc-earth-history/wiki/Formosa)
