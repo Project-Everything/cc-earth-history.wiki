@@ -5,7 +5,6 @@
 * **Asahikawa** (town) is created
 * **Bristol** (town) is created
 * **Buenos Aires** (town) is created
-* **Canakkale** (town) is created
 * **Chongqing** (town) is created
 * **Constantinople** (town) is created
 * **Esa** (town) is created
@@ -41,6 +40,7 @@
 * **Albania Kosovo** (town) is created
 * **Beijing** (town) is created
 * **Budapest** (town) is created
+* **Canakkale** (town) is created
 * **Cook Island** (town) is created
 * **Croatia** (town) is created
 * **East Dacia** (town) is created
