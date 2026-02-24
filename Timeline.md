@@ -68,3 +68,5 @@
 * **Albac** (town) is sent to ruins
 * **East Dacia** (town) is abandoned
 
+## February 24th
+* **Hawaii** (town) is created
