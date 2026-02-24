@@ -5,7 +5,7 @@
 ### Towns
 * Albac 
 * Albania Kosovo
-* Asahikawa
+* [Asahikawa](https://github.com/Project-Everything/cc-earth-history/wiki/Asahikawa)
 * Beijing
 * Belozersk
 * Bristol
