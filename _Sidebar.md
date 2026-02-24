@@ -45,3 +45,13 @@
 * Volga 
 * World Spawn 
 * Yuzhou
+
+### Nations
+* American Federation
+* Byzantium
+* Canada
+* Croatia Hungary
+* England
+* Japan
+* Mongol Empire
+* United Kingdom
