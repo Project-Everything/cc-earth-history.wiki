@@ -69,3 +69,6 @@
 
 ## February 24th
 * **Hawaii** (town) is created
+
+## February 25th
+* **Monterey** (town) is created
