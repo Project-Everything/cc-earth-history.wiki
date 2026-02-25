@@ -29,6 +29,7 @@
 * [Kerguelen Islands](https://github.com/Project-Everything/cc-earth-history/wiki/Kerguelen-Islands)
 * [Kedzierzyn Kozle](https://github.com/Project-Everything/cc-earth-history/wiki/Kedzierzyn-Kozle)
 * [London](https://github.com/Project-Everything/cc-earth-history/wiki/London)
+* [Monterey](https://github.com/Project-Everything/cc-earth-history/wiki/Monterey)
 * [Nevada](https://github.com/Project-Everything/cc-earth-history/wiki/Nevada)
 * [Odesa](https://github.com/Project-Everything/cc-earth-history/wiki/Odesa)
 * [Panau](https://github.com/Project-Everything/cc-earth-history/wiki/Panau)
