@@ -12,10 +12,8 @@
 * [Budapest](https://github.com/Project-Everything/cc-earth-history/wiki/Budapest)
 * [Buenos Aires](https://github.com/Project-Everything/cc-earth-history/wiki/Buenos-Aires)
 * [Canakkale](https://github.com/Project-Everything/cc-earth-history/wiki/Canakkale)
-* [Chongqing](https://github.com/Project-Everything/cc-earth-history/wiki/Chongqing)
 * [Constantinople](https://github.com/Project-Everything/cc-earth-history/wiki/Constantinople)
 * [Cook Island](https://github.com/Project-Everything/cc-earth-history/wiki/Cook-Island)
-* [Croatia](https://github.com/Project-Everything/cc-earth-history/wiki/Croatia)
 * [Culvers](https://github.com/Project-Everything/cc-earth-history/wiki/Culvers)
 * [Dacia](https://github.com/Project-Everything/cc-earth-history/wiki/Dacia)
 * [Daguanyuan](https://github.com/Project-Everything/cc-earth-history/wiki/Daguanyuan)
@@ -24,6 +22,7 @@
 * [Forks](https://github.com/Project-Everything/cc-earth-history/wiki/Forks)
 * [Formosa](https://github.com/Project-Everything/cc-earth-history/wiki/Formosa)
 * [Hawaii](https://github.com/Project-Everything/cc-earth-history/wiki/Hawaii)
+* [Hongyuan](https://github.com/Project-Everything/cc-earth-history/wiki/Hongyuan)
 * [Jeju](https://github.com/Project-Everything/cc-earth-history/wiki/Jeju)
 * [Karakorum](https://github.com/Project-Everything/cc-earth-history/wiki/Karakorum)
 * [Kerguelen Islands](https://github.com/Project-Everything/cc-earth-history/wiki/Kerguelen-Islands)
@@ -47,6 +46,8 @@
 * [Volga](https://github.com/Project-Everything/cc-earth-history/wiki/Volga)
 * [World Spawn](https://github.com/Project-Everything/cc-earth-history/wiki/World-Spawn)
 * [Yuzhou](https://github.com/Project-Everything/cc-earth-history/wiki/Yuzhou)
+* [Zagreb](https://github.com/Project-Everything/cc-earth-history/wiki/Zagreb)
+* [Zhuyi](https://github.com/Project-Everything/cc-earth-history/wiki/Zhuyi)
 
 ### Nations
 * [American Federation](https://github.com/Project-Everything/cc-earth-history/wiki/American-Federation)
