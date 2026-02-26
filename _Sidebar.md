@@ -56,4 +56,5 @@
 * [England](https://github.com/Project-Everything/cc-earth-history/wiki/England)
 * [Japan](https://github.com/Project-Everything/cc-earth-history/wiki/Japan)
 * [Mongol Empire](https://github.com/Project-Everything/cc-earth-history/wiki/Mongol-Empire)
+* [Tianxia](https://github.com/Project-Everything/cc-earth-history/wiki/Tianxia)
 * [United Kingdom](https://github.com/Project-Everything/cc-earth-history/wiki/United-Kingdom)
