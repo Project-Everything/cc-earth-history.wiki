@@ -4,7 +4,7 @@
 
 ### Towns
 * [Albac](https://github.com/Project-Everything/cc-earth-history/wiki/Albac)
-* [Albania Kosovo](https://github.com/Project-Everything/cc-earth-history/wiki/Albania-Kosovo)
+* [Albania-Kosovo](https://github.com/Project-Everything/cc-earth-history/wiki/Albania-Kosovo)
 * [Asahikawa](https://github.com/Project-Everything/cc-earth-history/wiki/Asahikawa)
 * [Beijing](https://github.com/Project-Everything/cc-earth-history/wiki/Beijing)
 * [Belozersk](https://github.com/Project-Everything/cc-earth-history/wiki/Belozersk)
