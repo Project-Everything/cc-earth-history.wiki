@@ -37,6 +37,7 @@
 * [Shambhala](https://github.com/Project-Everything/cc-earth-history/wiki/Shambhala)
 * [Shanghai](https://github.com/Project-Everything/cc-earth-history/wiki/Shanghai)
 * [Stamford](https://github.com/Project-Everything/cc-earth-history/wiki/Stamford)
+* [Switzerland](https://github.com/Project-Everything/cc-earth-history/wiki/Switzerland)
 * [Sydney](https://github.com/Project-Everything/cc-earth-history/wiki/Sydney)
 * [Texas](https://github.com/Project-Everything/cc-earth-history/wiki/Texas)
 * [The Rig Commonwealth](https://github.com/Project-Everything/cc-earth-history/wiki/The-Rig-Commonwealth)
