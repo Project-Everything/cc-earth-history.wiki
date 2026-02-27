@@ -31,6 +31,7 @@
 * [Monterey](https://github.com/Project-Everything/cc-earth-history/wiki/Monterey)
 * [Nevada](https://github.com/Project-Everything/cc-earth-history/wiki/Nevada)
 * [Odesa](https://github.com/Project-Everything/cc-earth-history/wiki/Odesa)
+* [Ordos](https://github.com/Project-Everything/cc-earth-history/wiki/Ordos)
 * [Panau](https://github.com/Project-Everything/cc-earth-history/wiki/Panau)
 * [Pattaya](https://github.com/Project-Everything/cc-earth-history/wiki/Pattaya)
 * [Shambhala](https://github.com/Project-Everything/cc-earth-history/wiki/Shambhala)
