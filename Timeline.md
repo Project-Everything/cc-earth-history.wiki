@@ -72,3 +72,9 @@
 
 ## February 25th
 * **Monterey** (town) is created
+
+## February 26th
+* **Zhuyi** (town) is created
+
+##February 27th
+* **Ordos** (town) is created
