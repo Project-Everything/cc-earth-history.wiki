@@ -1,3 +1,3 @@
-Town created February 25th 2026 by _RossWell_.
+Town created February 25th 2026 by _RossWell.
 
 * Monterey joined the nation of American Federation.
