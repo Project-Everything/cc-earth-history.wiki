@@ -65,6 +65,7 @@
 * [badwthnames](https://github.com/Project-Everything/cc-earth-history/wiki/badwthnames)
 * [boo_mac](https://github.com/Project-Everything/cc-earth-history/wiki/boo_mac)
 * [Crowblers](https://github.com/Project-Everything/cc-earth-history/wiki/Crowblers)
+* [SpektrSoyuz](https://github.com/Project-Everything/cc-earth-history/wiki/SpektrSoyuz)
 * [ZavidLife](https://github.com/Project-Everything/cc-earth-history/wiki/ZavidLife)
 
 ### Significant Events
