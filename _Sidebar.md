@@ -69,3 +69,4 @@
 * [ZavidLife](https://github.com/Project-Everything/cc-earth-history/wiki/ZavidLife)
 
 ### Significant Events
+* [Bulgarian Incursion](https://github.com/Project-Everything/cc-earth-history/wiki/Bulgarian_Incursion)
