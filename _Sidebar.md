@@ -69,7 +69,7 @@
 * [ZavidLife](https://github.com/Project-Everything/cc-earth-history/wiki/ZavidLife)
 
 ### Significant Events
-* [Bulgarian Incursion](https://github.com/Project-Everything/cc-earth-history/wiki/Bulgarian-Incursion)
+* [Bulgarian Incursion](https://github.com/Project-Everything/cc-earth-history/wiki/Bulgarian_Incursion)
 
 ### Non-Political Entities
 * [University of Tirana](https://github.com/Project-Everything/cc-earth-history/wiki/University-of-Tirana)
