@@ -77,3 +77,6 @@
 
 ### Non-Political Entities
 * [University of Tirana](https://github.com/Project-Everything/cc-earth-history/wiki/University-of-Tirana)
+
+### Ideologies
+* [Balkan Republicanism](https://github.com/Project-Everything/cc-earth-history/wiki/Balkan-Republicanism)
