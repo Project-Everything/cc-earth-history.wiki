@@ -65,6 +65,10 @@
 * [badwthnames](https://github.com/Project-Everything/cc-earth-history/wiki/badwthnames)
 * [boo_mac](https://github.com/Project-Everything/cc-earth-history/wiki/boo_mac)
 * [Crowblers](https://github.com/Project-Everything/cc-earth-history/wiki/Crowblers)
+* [cuerny](https://github.com/Project-Everything/cc-earth-history/wiki/cuerny)
+* [Moonerino](https://github.com/Project-Everything/cc-earth-history/wiki/Moonerino)
+* [nanashakusama_](https://github.com/Project-Everything/cc-earth-history/wiki/nanashakusama_)
+* [onag](https://github.com/Project-Everything/cc-earth-history/wiki/onag)
 * [SpektrSoyuz](https://github.com/Project-Everything/cc-earth-history/wiki/SpektrSoyuz)
 * [ZavidLife](https://github.com/Project-Everything/cc-earth-history/wiki/ZavidLife)
 
