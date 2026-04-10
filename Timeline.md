@@ -77,10 +77,10 @@
 * **Zhuyi** (town) is created
 * **Tianxia** (nation) is created
 
-##February 27th
+## February 27th
 * **Ordos** (town) is created
 
-## February 27th-March 18th
+## February 28th-March 18th
 * Information is missing, if any events happened in this time, please add them to the timeline.
 
 ## March 19th
