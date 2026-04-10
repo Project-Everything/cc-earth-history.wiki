@@ -54,7 +54,7 @@
 * [American Federation](https://github.com/Project-Everything/cc-earth-history/wiki/American-Federation)
 * [Byzantium](https://github.com/Project-Everything/cc-earth-history/wiki/Byzantium)
 * [Canada](https://github.com/Project-Everything/cc-earth-history/wiki/Canada)
-* [Croatia-Hungary](https://github.com/Project-Everything/cc-earth-history/wiki/Croatia-Hungary)
+* [Croatia-Hungary](https://github.com/Project-Everything/cc-earth-history/wiki/Croatia%E2%80%90Hungary)
 * [England](https://github.com/Project-Everything/cc-earth-history/wiki/England)
 * [Japan](https://github.com/Project-Everything/cc-earth-history/wiki/Japan)
 * [Mongol Empire](https://github.com/Project-Everything/cc-earth-history/wiki/Mongol-Empire)
