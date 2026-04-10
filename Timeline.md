@@ -80,11 +80,11 @@
 ##February 27th
 * **Ordos** (town) is created
 
-##February 27th-March 18th
+## February 27th-March 18th
 * Information is missing, if any events happened in this time, please add them to the timeline.
 
-##March 19th
+## March 19th
 * [onag](https://github.com/Project-Everything/cc-earth-history/wiki/onag) posts an anti-Rus poster in the Discord server, this causes tensions between Croatia-Hungary and Rus.
 
-##March 29th
+## March 29th
 * The Treaty of the Danube is signed, resolving tensions between Croatia-Hungary and Rus, ending the [Bulgarian Incursion](https://github.com/Project-Everything/cc-earth-history/wiki/Bulgarian_Incursion).
