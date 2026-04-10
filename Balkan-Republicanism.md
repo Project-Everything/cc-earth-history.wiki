@@ -9,7 +9,7 @@ The executive branch, simply referred to as 'the government' or 'the cabinet' is
 
 The legislative branch, also known as 'The National Assembly' is an assembly consisting of every mayor in the nation. Here laws get debated, amended, voted,... It is led by the Prime Minister. Since the President is also a mayor, he is also a member of the assembly. The PM is also a member of the assembly, even if he isn't mayor of a town. Both the President and PM have veto powers, and can strike down any law that gets passed, however they still need the support of the assembly to pass laws. 
 
-A valid plenary meeting of the assembly requires atleast 50% or 4 people (whichever is less) to be present. The amount of votes a mayor gets are based on both town population and nation bank contribution, the base amount of votes a mayor gets is 1.
+A valid plenary meeting of the assembly requires atleast 50% or 4 people (whichever is less) to be present. The amount of votes a mayor gets are based on both town population and nation bank contribution, the base amount of votes a mayor gets is 1. This system of multiple votes/person is used to incentivise mayors to recruit players to increase the nations claimbonus and relevance on the server, and as a way to fund the nationbank.
 
 Political parties do not exist in this system, since democratic elections are not a thing in this system, though they are not forbidden. Towns are allowed to democratically elect their mayor, and this democratically elected mayor will become a valid member of the assembly. Assemblymen are allowed to collaborate on certain laws or projects, which would cause the creation of parlementary blocs.
 
