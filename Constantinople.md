@@ -5,7 +5,7 @@
 * Constantinople joins Byzantium, the first European town and the first European nation on CC 2
 
 
-** ~April 2026**
+**April 2026**
 
 * Constantinople falls into ruin due to inactivity 
 
