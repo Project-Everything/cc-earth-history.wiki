@@ -2,7 +2,7 @@
 
 * Constantinople is formed by superiorob
 
-* Constantinople joins Byzantium, the first European town and the first European nation on CC 2
+* Constantinople joins Byzantium, becoming the first European town and the first European nation on CC 2
 
 
 **April 2026**
